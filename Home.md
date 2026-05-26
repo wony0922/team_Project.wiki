@@ -1,7 +1,8 @@
-Welcome to the team_Project wiki!
+# DB_Buddy Wiki
 
+## 목차
 
-+  1. DB_BUDDY 소개
-  +  2. DB_BUDDY 사용법 안내
-  +  3. 의존성 오류 발생 시
-  +  4. 라이센스 안내
+- [소개](소개.md)
+- [사용법 안내](사용법.md)
+- [의존성 오류 발생 시](오류_해결.md)
+- [라이선스 안내](라이선스.md)
